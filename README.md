@@ -1,5 +1,7 @@
 # SimpleJSONConfig
 
+Docs for SimpleJSONConfig: https://ignitedstudios.dev/free/simplejsonconfig
+
 
 Maven:
 
